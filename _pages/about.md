@@ -8,7 +8,7 @@ redirect_from:
 
 ## About
 
-Hi! I'm Hangzhou He (<font face=STKaiti>何航舟</font>) from Peking University. I'm a Ph.D. student at the **M**olecular **I**maging and **M**achine **I**ntelligence Lab ([MILab](https://wiki.milab.wiki/)), under the supervision of assistant professor [Yanye Lu](https://scholar.google.com/citations?hl=en&authuser=1&user=WSFToOMAAAAJ) (<font face=STKaiti>卢闫晔</font>) and professor [Qiushi Ren](https://scholar.google.com/citations?hl=en&authuser=1&user=7cOdUFgAAAAJ) (<font face=STKaiti>任秋实</font>).
+Hi! I'm Hangzhou He (<font face=STKaiti>何航舟</font>) from Peking University. I'm a Ph.D. student at the [MILab](https://milab.wiki/), under the supervision of assistant professor [Yanye Lu](https://scholar.google.com/citations?hl=en&authuser=1&user=WSFToOMAAAAJ) (<font face=STKaiti>卢闫晔</font>) and professor [Qiushi Ren](https://scholar.google.com/citations?hl=en&authuser=1&user=7cOdUFgAAAAJ) (<font face=STKaiti>任秋实</font>).
 
 My research focuses on the intersection of artificial intelligence and biomedical applications, with a particular emphasis on the interpretability of deep learning models and explainable AI for knowledge discovery. Feel free to email me for any questions or interesting ideas.
 
@@ -106,9 +106,9 @@ My research focuses on the intersection of artificial intelligence and biomedica
 
 ## Academic Service
 
+- Journal Reviewer: Biomedical Optics Express, Optics Express, Image and Vision Computing
 - Conference Reviewer: ICLR, NeurIPS, ICML, ICCV, CVPR, ECCV, BMVC, AAAI, MICCAI, IPMI
 - Workshop Reviewer: {iMIMIC, CARE} @ MICCAI, MKLM @ IJCAI
-- Journal Reviewer: Biomedical Optics Express, Optics Express
 - Conference Volunteer: AAAI 2025
 
 ## Invited Talks

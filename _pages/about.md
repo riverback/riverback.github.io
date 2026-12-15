@@ -118,3 +118,4 @@ My research focuses on the intersection of artificial intelligence and biomedica
 ## Software & Patents
 
 - **Chinese Invention Patent (ZL 2024 1 0941326.8)**: A robust model-based feature attribution algorithm with strong specificity.
+- **Digital Plant**: An interactive playground for generative botany, computational morphogenesis and artificial life. [website](http://hangzhouhe.com/digital-plant/)

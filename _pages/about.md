@@ -51,6 +51,11 @@ My research focuses on the intersection of artificial intelligence and biomedica
 
 <div class="publication-list" markdown="1">
 
+- **EC-MIL: Disentangling Evidence and Context for Intrinsic Instance-Level Explanations**  
+<span class="publication-authors">Gaoyi Tian\#, **Hangzhou He**\#, Haohong Liang, Fan Bai, Yanye Lu\*</span>  
+<span class="publication-venue">*ICLR 2027* · Accept</span>  
+<span class="publication-links">[PDF](https://openreview.net/forum?id=9OaxyDK21s) [Code](https://anonymous.4open.science/r/EC-MIL-6449)</span>
+
 - **Training-free Test-time Improvement for Explainable Medical Image Classification**  
 <span class="publication-authors">**Hangzhou He**\#, Jiachen Tang\#, Lei Zhu, Kaiwen Li, Yanye Lu\*</span>  
 <span class="publication-venue">*MICCAI 2025* · Spotlight</span>  
